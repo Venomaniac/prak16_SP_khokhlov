@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "pra16_khokhlov\\pra16_khokhlov.vcxproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

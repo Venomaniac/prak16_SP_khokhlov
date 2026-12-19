@@ -1,0 +1,11 @@
+﻿  server.cpp
+C:\pra16_khokhlov\server\server.cpp(61,23): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\pra16_khokhlov\server\server.cpp(67,49): warning C4244: return: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\pra16_khokhlov\server\server.cpp(168,40): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\pra16_khokhlov\server\server.cpp(168,40): warning C4267:         with
+C:\pra16_khokhlov\server\server.cpp(168,40): warning C4267:         [
+C:\pra16_khokhlov\server\server.cpp(168,40): warning C4267:             _Ty=int
+C:\pra16_khokhlov\server\server.cpp(168,40): warning C4267:         ]
+C:\pra16_khokhlov\server\server.cpp(247,39): warning C4244: =: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+C:\pra16_khokhlov\server\server.cpp(255,19): warning C4244: инициализация: преобразование "ULONGLONG" в "DWORD", возможна потеря данных
+  server.vcxproj -> C:\pra16_khokhlov\x64\Debug\server.exe
