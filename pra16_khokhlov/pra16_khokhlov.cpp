@@ -17,7 +17,8 @@ int main() {
     HANDLE hEventResume = CreateEvent(NULL, TRUE, FALSE, L"RaidResume");
     HANDLE hEventTerminate = CreateEvent(NULL, TRUE, FALSE, L"RaidTerminate");
     HANDLE hEventServerReady = CreateEvent(NULL, FALSE, FALSE, L"RaidServerReady");
-    if (!hEventStart || !hEventPause || !hEventResume || !hEventTerminate || !hEventServerReady) {
+    HANDLE hEventBossSpecial = CreateEvent(NULL, TRUE, FALSE, L"RaidBossSpecial");
+    if (!hEventStart || !hEventPause || !hEventResume || !hEventTerminate || !hEventServerReady || !hEventBossSpecial) {
         cerr << "Ошибка создания событий." << endl;
         return 1;
     }
@@ -106,5 +107,6 @@ int main() {
     CloseHandle(hEventResume);
     CloseHandle(hEventTerminate);
     CloseHandle(hEventServerReady);
+    CloseHandle(hEventBossSpecial);
     return 0;
 }
